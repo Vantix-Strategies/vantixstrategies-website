@@ -6,7 +6,7 @@ const focusAreas = [
   "Lakehouse design and migration planning",
   "Snowflake, Databricks, and Delta Lake implementation",
   "dbt model architecture and semantic layer design",
-  "Airflow / Prefect orchestration for batch + event pipelines",
+  "Batch and event-driven pipeline orchestration",
   "Streaming with Kafka / Kinesis for operational use cases",
   "Data quality, lineage, and observability controls",
 ];
@@ -33,12 +33,12 @@ const engagementPhases = [
 export const metadata: Metadata = {
   title: "Enterprise Data Engineering",
   description:
-    "AI is only as good as the data beneath it. Embedded data engineering on Snowflake, dbt, Airflow, Delta Lake, and Spark — built for production, not dashboards.",
+    "AI is only as good as the data beneath it. Embedded data engineering on Snowflake, dbt, Delta Lake, and Spark.",
   alternates: { canonical: "/capabilities/data-engineering" },
   openGraph: {
     title: "Enterprise Data Engineering | Vantix Strategies",
     description:
-      "Snowflake, dbt, Airflow, Delta Lake, and Spark pipelines engineered for production AI.",
+      "Snowflake, dbt, Delta Lake, and Spark pipelines engineered for production AI.",
     url: "/capabilities/data-engineering",
     images: ["/opengraph-image.png"],
   },
@@ -54,7 +54,7 @@ export default function DataEngineeringPage() {
             Data Engineering
           </h1>
           <p className="text-xs tracking-widest text-zinc-600 uppercase font-mono mb-7">
-            Snowflake · dbt · Airflow · Delta Lake · Spark
+            Snowflake · dbt · Delta Lake · Spark
           </p>
           <p className="text-zinc-400 font-light max-w-3xl leading-relaxed">
             Reliable AI requires reliable data. We embed with your team to modernize pipelines, unify semantics,

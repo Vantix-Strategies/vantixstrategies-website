@@ -89,17 +89,15 @@ const CAPABILITIES = [
   },
   {
     id: "ops",
-    name: "Operational Redesign",
-    subtitle: "M&A Integration · Process · Automation",
-    description:
-      "Compress multi-year integration timelines and redesign technical operations post-acquisition to protect projected deal value.",
+    name: "Organizational Modernization",
+    subtitle: "FDE Pods · AI Development Lifecycle",
+    description: "Estimate the value of time reclaimed when pods reduce coordination and rework through shared AI development practices.",
     Icon: Settings,
-    helpTitle: "How Operational Redesign saves you money",
+    helpTitle: "How the modernization scenario works",
     helpPoints: [
-      "Bain & Company post-M&A research shows acquirers recover only 50 to 60% of projected deal value due to integration delays and process fragmentation.",
-      "We model 30% of revenue as flowing through operational processes that are directly subject to redesign and automation.",
-      "Lean process improvement benchmarks (McKinsey Ops Practice) indicate 20% efficiency gains are consistently achievable in the first 12 months of systematic redesign.",
-      "Formula: Revenue × 30% (operationally-dependent revenue) × 20% (efficiency gain rate)",
+      "This illustrative scenario assumes one in ten employees participates in a pod.",
+      "It models half an hour to one hour per participant per week reclaimed from coordination and rework.",
+      "Annual capacity value equals participants × hours reclaimed × 52 × the calculator’s revenue-per-working-hour estimate. Actual value depends on adoption and measured time savings.",
     ],
   },
 ];
@@ -180,22 +178,24 @@ function calculate(data: FormData): Results {
   }
 
   if (caps.includes("ops")) {
-    const opsDependentRevenue = rev * 0.3;
-    const base = opsDependentRevenue * 0.2;
-    const low = Math.round(base * 0.85);
-    const high = Math.round(base * 1.5);
+    const participants = Math.max(1, Math.round(emp / 10));
+    const lowHours = participants * 0.5 * 52;
+    const highHours = participants * 52;
+    const low = Math.round(lowHours * hourlyRate);
+    const high = Math.round(highHours * hourlyRate);
+    hoursSaved += (lowHours + highHours) / 2;
     totalLow += low;
     totalHigh += high;
     breakdown.push({
       id: "ops",
-      name: "Operational Redesign",
+      name: "Organizational Modernization",
       low,
       high,
-      metric: "20 to 30% process efficiency gain",
+      metric: `${lowHours.toLocaleString()} to ${highHours.toLocaleString()} coordination hrs/yr reclaimed`,
       calcLines: [
-        `Ops-dependent revenue: ${fmt(rev)} × 30% = ${fmt(Math.round(opsDependentRevenue))} (Bain & Company M&A benchmark)`,
-        `Efficiency gain: ${fmt(Math.round(opsDependentRevenue))} × 20% = ${fmt(Math.round(base))} (McKinsey Lean Ops benchmark)`,
-        `Conservative to optimistic range: × 0.85 to × 1.50`,
+        `Illustrative participation: 10% of ${emp.toLocaleString()} employees, rounded to ${participants.toLocaleString()} participants (minimum one).`,
+        "Assumed weekly time reclaimed per participant: 0.5 to 1 hour.",
+        `Annual capacity value: ${lowHours.toLocaleString()} to ${highHours.toLocaleString()} hours × ${fmt(Math.round(hourlyRate))}/hr.`,
       ],
     });
   }

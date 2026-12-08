@@ -22,7 +22,7 @@ const sections = [
     title: "Smaller Pods, Same Output",
     subtitle: "The scrum team of the future",
     body: [
-      "Traditional product teams are five or more people, sized for the effort it used to take to write, test, and ship code. With AI absorbing much of the build work, groups of three can deliver the same result.",
+      "Traditional product teams are five or more people, sized for the effort it used to take to implement, test, and release software. With AI absorbing much of the build work, groups of three can deliver the same result.",
       "The work does not change. The number of people it takes to deliver it does. Roles stay distinct, and each person still specializes in a part of the software lifecycle, but there are fewer handoffs and far less coordination overhead.",
       "The real payoff is portfolio shape. More pods from the same headcount means more parallel bets, and pods become the natural long term owners of whatever forward deployed engineers prove out.",
     ],
@@ -120,7 +120,7 @@ const sections = [
     body: [
       "Days 0 to 30 are foundation: secure an executive sponsor, open the governance conversation with security, legal, and privacy, and stand up a minimum paved road.",
       "Days 30 to 60 are the first deserts: pick two or three with visible pain and a willing partner, baseline them before building, and run the first engagements.",
-      "Days 60 to 90 are prove and publish: ship, measure, and share results widely, open the intake front door, and start the knowledge base from day one. Hire versatile generalists over narrow specialists: builders who are comfortable with ambiguity, can talk with the business, and can ship end to end on their own.",
+      "Days 60 to 90 are prove and publish: release, measure, and share results widely, open the intake front door, and start the knowledge base from day one. Hire versatile generalists over narrow specialists: builders who are comfortable with ambiguity, can talk with the business, and can take work from discovery through rollout.",
     ],
     points: ["Foundation", "First deserts", "Prove and publish"],
   },

@@ -130,7 +130,7 @@ export function ContactForm() {
           <option value="">Select one...</option>
           <option value="ai">Custom AI Orchestration</option>
           <option value="data">Embedded Data Engineering</option>
-          <option value="reeng">Post Acquisition Operational Redesign</option>
+          <option value="reeng">Organizational Modernization through AI</option>
           <option value="discovery">Discovery Sprint</option>
           <option value="other">Other</option>
         </select>

@@ -2,251 +2,121 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
+export const metadata: Metadata = {
+  title: "How FDE Pods Work",
+  description: "See how embedded engineering pods scope business problems, use a shared AI development lifecycle, and transfer proven work to an owning team.",
+  alternates: { canonical: "/process" },
+};
+
 const phases = [
   {
-    number: "01",
-    name: "Discovery Sprint",
-    duration: "Weeks 1 to 2",
-    tagline: "Understand before building.",
-    description:
-      "We spend the first two weeks embedded in your environment by attending standups, reviewing existing infrastructure, interviewing stakeholders, and mapping data flows. No slide decks. Just working sessions.",
+    id: "discovery",
+    title: "Discovery",
+    description: "The FDE pod sits with the people doing the work to map the workflow, systems, data, and decisions. Together with the business owner, the pod defines the problem and measures how the workflow performs today. Discovery establishes who should own the work and whether building a solution is worthwhile.",
     deliverables: [
-      "Technical audit of existing stack and data architecture",
-      "AI / automation readiness assessment",
-      "Prioritized opportunity backlog with effort and value estimates",
-      "Architecture decision records (ADRs) for the build phase",
-      "Defined success metrics and measurement framework",
+      "Current-state workflow, system, and data map",
+      "Technical and AI readiness assessment",
+      "Prioritized opportunities and an ownership recommendation",
+      "Agreed scope, constraints, baseline, and success measures",
     ],
-    capabilities: {
-      ai: "Identify the highest ROI automation candidates across existing workflows",
-      data: "Map data sources, quality gaps, and pipeline dependencies",
-      ops: "Document current state processes and integration bottlenecks",
-    },
+    ai: "Identify candidate workflows, available knowledge sources, and the evaluation and review requirements.",
+    data: "Map sources, pipeline dependencies, data quality gaps, and access constraints.",
   },
   {
-    number: "02",
-    name: "Architecture & Build",
-    duration: "Weeks 3 to 8",
-    tagline: "Ship working software, not prototypes.",
-    description:
-      "We build in production from day one. Every sprint produces functional, tested, and documented code checked into your repositories. You maintain full visibility through shared tooling with no black box development.",
+    id: "architecture-build",
+    title: "Architecture & Build",
+    description: "The pod prototypes quickly in your environment and puts working versions in front of stakeholders early and often. FDEs lead those conversations directly and use feedback to refine requirements and build the next revision. The shared AI-DLC speeds up implementation and testing while engineers review and verify the work.",
     deliverables: [
-      "Production ready implementation in your existing environment",
-      "Automated tests and CI/CD pipelines",
-      "Inline documentation and architecture diagrams",
-      "Weekly sprint reviews with your team",
-      "Staged rollout plan with rollback procedures",
+      "Working prototypes and a record of stakeholder feedback",
+      "Architecture decisions and tested implementation in your repositories",
+      "Automated tests and deployment configuration",
+      "Staged rollout plan with release criteria and rollback steps",
     ],
-    capabilities: {
-      ai: "RAG pipelines, agent frameworks, LLM routing, and prompt engineering in production",
-      data: "Snowflake/dbt models, Airflow DAGs, data quality checks, and semantic layer",
-      ops: "Workflow automation, process tooling, and integration scaffolding",
-    },
+    ai: "Build retrieval or agent workflows and test model behavior, guardrails, and human review points with stakeholders.",
+    data: "Build pipelines, data models, and semantic layers with quality checks and lineage.",
   },
   {
-    number: "03",
-    name: "Deploy to Production",
-    duration: "Weeks 8 to 12",
-    tagline: "Real usage. Real feedback. Real iteration.",
-    description:
-      "Production deployment is not the end. It is the beginning of the value curve. We support live rollout, monitor system behavior, and iterate based on real usage patterns. Adoption is part of the deliverable.",
+    id: "deploy-production",
+    title: "Deploy to Production",
+    description: "The pod rolls out the system in stages, helps users adopt it, and watches how it behaves in real workflows. Stakeholder feedback and production measurements guide the next iterations. The pod and business owner review results against the discovery baseline.",
     deliverables: [
-      "Monitored production deployment with alerting and observability",
-      "User onboarding and internal adoption sessions",
-      "Performance benchmarking against the baseline from before the engagement",
-      "Issue triage and rapid iteration cycles",
+      "Monitored rollout with alerting and rollback procedures",
+      "User onboarding and a process for triaging feedback",
+      "Performance and adoption results against the baseline",
       "Updated runbooks and operating procedures",
     ],
-    capabilities: {
-      ai: "Agent orchestration in live workflows with feedback loops and model monitoring",
-      data: "Live pipeline observability, SLA dashboards, and data quality alerting",
-      ops: "Operational handoff with trained internal champions and escalation paths",
-    },
+    ai: "Monitor model behavior, evaluation results, exceptions, and escalation paths in live workflows.",
+    data: "Monitor pipeline reliability, data freshness, and quality alerts against agreed service levels.",
   },
   {
-    number: "04",
-    name: "Handoff & Team Ownership",
-    duration: "Weeks 12 to 16",
-    tagline: "Our goal is to make ourselves redundant.",
-    description:
-      "The engagement ends when your team can own, extend, and operate everything we built without us. We transfer full IP, train your engineers, document everything, and leave no dependencies on Vantix.",
+    id: "handoff",
+    title: "Handoff & Team Ownership",
+    description: "The technology lives in your environment and belongs to your team from day one. The pod works with the named internal owners to verify they can operate, troubleshoot, and extend it, then transitions responsibility with the documentation and access they need.",
     deliverables: [
-      "Full IP transfer: all code, configs, and credentials",
-      "Internal team training and knowledge transfer sessions",
-      "Comprehensive system documentation in your preferred format",
-      "Thirty day support window after handoff (async)",
-      "Optional retainer for ongoing iteration (scoped separately)",
+      "Named system owners and confirmed access to repositories and tooling",
+      "Architecture documentation, runbooks, and escalation paths",
+      "Training and a walkthrough of common operational tasks",
+      "Prioritized follow-up work for the owning team",
     ],
-    capabilities: {
-      ai: "Model management playbook, prompt iteration guide, and escalation framework",
-      data: "Pipeline ownership guide, dbt model documentation, and oncall runbook",
-      ops: "Process owner designation, workflow documentation, and governance framework",
-    },
+    ai: "Hand over evaluation suites, model and prompt configuration, monitoring, and procedures for updating the workflow.",
+    data: "Confirm ownership of pipelines and models and rehearse recovery, backfills, and quality issue triage.",
   },
 ];
 
-const capabilityLabels: Record<string, string> = {
-  ai: "AI Orchestration",
-  data: "Data Engineering",
-  ops: "Operational Redesign",
-};
-
-export const metadata: Metadata = {
-  title: "Our Process",
-  description:
-    "How we work: understand before building, ship working software instead of prototypes, iterate on real usage, and aim to make ourselves redundant.",
-  alternates: { canonical: "/process" },
-  openGraph: {
-    title: "Our Process | Vantix Strategies",
-    description:
-      "A four-phase engagement model built to ship production software, not slide decks.",
-    url: "/process",
-    images: ["/opengraph-image.png"],
-  },
-};
-
 export default function ProcessPage() {
   return (
-    <div className="pt-14">
-      {/* Hero */}
-      <section className="border-b border-zinc-800 py-24 bg-[#09090b]">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-start">
-          <div>
-            <span className="text-xs tracking-[0.2em] uppercase text-zinc-600">How We Work</span>
-            <h1
-              className="text-4xl md:text-5xl text-white mt-3 mb-8"
-              style={{ fontWeight: 300, letterSpacing: "0.05em" }}
-            >
-              From Kickoff
-              <br />
-              to Team Ownership.
-            </h1>
-            <p className="text-zinc-400 font-light leading-relaxed mb-4">
-              Every Vantix engagement follows the same four-phase structure regardless of which capabilities are in
-              scope. The phases are designed to move fast, maintain full transparency, and transfer ownership to
-              your team by the end.
-            </p>
-            <p className="text-zinc-400 font-light leading-relaxed">
-              Below is a clear breakdown of what happens in each phase and how the work changes based on whether
-              your focus is AI Orchestration, Data Engineering, Operational Redesign, or a combination of all three.
-            </p>
-          </div>
-          <div className="border border-zinc-800 divide-y divide-zinc-800">
-            {[
-              { metric: "2 weeks", label: "From kickoff to first production insight" },
-              { metric: "< 6 weeks", label: "Typical time from kickoff to first working build" },
-              { metric: "90 days", label: "Target window for positive ROI on engagement investment" },
-              { metric: "0", label: "IP retained by Vantix. Everything we build is yours." },
-            ].map((item, i) => (
-              <div key={i} className="px-8 py-6">
-                <div className="text-2xl text-white mb-1" style={{ fontWeight: 300 }}>
-                  {item.metric}
-                </div>
-                <div className="text-xs text-zinc-500">{item.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+    <div className="min-h-screen bg-zinc-950 pt-14 text-zinc-100">
+      <section className="mx-auto max-w-6xl px-6 py-20 lg:px-8">
+        <h1 className="text-5xl font-light tracking-tight sm:text-6xl">How FDE pods work</h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-zinc-300">
+          A Forward Deployed Engineering (FDE) pod embeds where the business problem lives. Each FDE can move between discovery, product decisions, implementation, testing, and deployment as the work demands. An AI-driven software development lifecycle (AI-DLC) makes that range practical.
+        </p>
+        <aside className="mt-10 border border-zinc-700 bg-zinc-900 p-6">
+          <h2 className="text-xl font-medium">The shared AI-DLC</h2>
+          <p className="mt-3 max-w-3xl leading-relaxed text-zinc-300">
+            FDE, build, and operations teams use the same approved model access, secure data connections, reusable workflows, review standards, and deployment paths. AI supports implementation, testing, and documentation. Engineers own the decisions and verify the results.
+          </p>
+          <Link href="/decks/workforce-transformation-with-ai#/title" className="mt-5 inline-flex items-center gap-2 text-sm hover:underline">
+            View the workforce transformation presentation <ArrowRight aria-hidden="true" size={16} />
+          </Link>
+        </aside>
 
-      {/* Timeline phases */}
-      {phases.map((phase, pi) => (
-        <section
-          key={pi}
-          className={`py-20 border-b border-zinc-800 ${pi % 2 === 0 ? "bg-[#18181b]" : "bg-[#09090b]"}`}
-        >
-          <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <div className="grid lg:grid-cols-12 gap-10">
-              {/* Phase header */}
-              <div className="lg:col-span-4">
-                <div className="flex items-start gap-4 mb-6">
-                  <div className="flex-shrink-0">
-                    <span className="text-xs font-mono text-zinc-700 tracking-wider">{phase.number}</span>
-                    <div className="w-px h-12 bg-zinc-800 ml-1.5 mt-2" />
+        <section aria-labelledby="engagement-timeline" className="mt-14">
+          <h2 id="engagement-timeline" className="text-3xl font-light tracking-tight">Engagement timeline</h2>
+          <ol className="mt-7 border-l border-zinc-700">
+            {phases.map((phase, index) => (
+              <li key={phase.id} id={phase.id} className="relative scroll-mt-20 pb-5 pl-5 last:pb-0 sm:pl-8">
+                <span aria-hidden="true" className="absolute -left-[5px] top-8 size-[9px] rounded-full bg-zinc-300" />
+                <div className="grid gap-6 border border-zinc-800 bg-zinc-900/60 p-5 sm:p-7 lg:grid-cols-3">
+                  <div>
+                    <p className="font-mono text-xs uppercase tracking-widest text-zinc-400">Phase {index + 1}</p>
+                    <h3 className="mt-2 text-xl font-medium">{phase.title}</h3>
+                    <p className="mt-3 text-sm leading-relaxed text-zinc-300">{phase.description}</p>
                   </div>
                   <div>
-                    <span className="text-xs font-mono text-zinc-600 tracking-wider block mb-1">{phase.duration}</span>
-                    <h2
-                      className="text-2xl text-white mb-2"
-                      style={{ fontWeight: 300, letterSpacing: "0.04em" }}
-                    >
-                      {phase.name}
-                    </h2>
-                    <p className="text-sm text-zinc-500 font-light italic">{phase.tagline}</p>
+                    <h4 className="text-sm font-medium">Deliverables</h4>
+                    <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-zinc-300">
+                      {phase.deliverables.map((deliverable) => <li key={deliverable}>{deliverable}</li>)}
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="text-sm font-medium">By capability</h4>
+                    <dl className="mt-3 space-y-4 text-sm leading-relaxed">
+                      <div>
+                        <dt><Link href="/capabilities/ai-orchestration" className="underline underline-offset-4">AI orchestration</Link></dt>
+                        <dd className="mt-1 text-zinc-300">{phase.ai}</dd>
+                      </div>
+                      <div>
+                        <dt><Link href="/capabilities/data-engineering" className="underline underline-offset-4">Data engineering</Link></dt>
+                        <dd className="mt-1 text-zinc-300">{phase.data}</dd>
+                      </div>
+                    </dl>
                   </div>
                 </div>
-                <p className="text-sm text-zinc-400 font-light leading-relaxed">{phase.description}</p>
-              </div>
-
-              {/* Deliverables */}
-              <div className="lg:col-span-4">
-                <h3
-                  className="text-xs tracking-[0.15em] uppercase text-zinc-600 mb-4"
-                >
-                  Deliverables
-                </h3>
-                <ul className="space-y-2.5">
-                  {phase.deliverables.map((d, i) => (
-                    <li key={i} className="flex items-start gap-2.5 text-xs text-zinc-400 leading-relaxed">
-                      <ArrowRight className="w-3 h-3 mt-0.5 flex-shrink-0 text-zinc-700" />
-                      {d}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Per-capability activity */}
-              <div className="lg:col-span-4">
-                <h3
-                  className="text-xs tracking-[0.15em] uppercase text-zinc-600 mb-4"
-                >
-                  By Capability
-                </h3>
-                <div className="space-y-3">
-                  {(Object.entries(phase.capabilities) as [string, string][]).map(([key, text]) => (
-                    <div key={key} className="border border-zinc-800 p-4">
-                      <p className="text-xs font-mono text-zinc-600 tracking-wider mb-1.5">
-                        {capabilityLabels[key]}
-                      </p>
-                      <p className="text-xs text-zinc-500 font-light leading-relaxed">{text}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
+              </li>
+            ))}
+          </ol>
         </section>
-      ))}
-
-      {/* CTA */}
-      <section className="py-24 bg-[#18181b]">
-        <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-          <h2
-            className="text-3xl text-white mb-5"
-            style={{ fontWeight: 300, letterSpacing: "0.05em" }}
-          >
-            Ready to start the clock?
-          </h2>
-          <p className="text-zinc-400 font-light mb-10 max-w-xl mx-auto leading-relaxed">
-            Most engagements begin within two weeks of an initial conversation. Reach out to discuss scope,
-            timeline, and availability.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link
-              href="/about#contact"
-              className="inline-flex items-center gap-2 text-sm tracking-[0.1em] uppercase bg-white text-zinc-900 px-8 py-3.5 hover:bg-zinc-200 transition-colors font-medium"
-            >
-              Start a Conversation
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link
-              href="/value-calculator"
-              className="inline-flex items-center gap-2 text-sm tracking-[0.1em] uppercase border border-zinc-700 text-zinc-300 px-8 py-3.5 hover:border-zinc-400 hover:text-white transition-all"
-            >
-              Estimate Your Value
-            </Link>
-          </div>
-        </div>
       </section>
     </div>
   );

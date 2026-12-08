@@ -7,12 +7,12 @@ export const metadata: Metadata = {
     template: "%s | Vantix Strategies",
   },
   description:
-    "Three capabilities engineered into production inside your environment: custom AI orchestration, enterprise data engineering, and post-acquisition operational redesign.",
+    "Custom AI orchestration, enterprise data engineering, and organizational modernization.",
   alternates: { canonical: "/capabilities" },
   openGraph: {
     title: "Capabilities | Vantix Strategies",
     description:
-      "Custom AI orchestration, enterprise data engineering, and operational redesign — built for production, not slides.",
+      "AI and data engineering in your environment, plus modernization through AI enablement.",
     url: "/capabilities",
     images: ["/opengraph-image.png"],
   },

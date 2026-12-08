@@ -57,7 +57,7 @@ export default function CareersPage() {
               Build the thing.
             </h1>
             <p className="text-lg text-zinc-400 font-light leading-relaxed mb-6 max-w-2xl">
-              We&apos;re Forward Deployed Engineers — we don&apos;t deliver slide decks, we ship production AI systems.
+              We&apos;re Forward Deployed Engineers who work directly with users and build AI systems inside client environments.
               This is the exact track we&apos;d hand a new engineer: five phases where you build and deploy a real AI
               system on cloud infrastructure you own, by directing an AI assistant the way we work every day.
             </p>

@@ -93,7 +93,7 @@ export const introContent = {
       title: "Ask follow-ups until it's clear",
       text: "“Why this way and not another?” “What does this line do?”",
     },
-    { title: "Ship it, then iterate", text: "Nothing's right on the first try; refining is the job." },
+    { title: "Release it, then iterate", text: "Nothing's right on the first try; refining is the job." },
   ],
   unstuckPrompts: [
     {
@@ -340,7 +340,7 @@ gcloud auth application-default login    # creds for local code`,
   {
     slug: "ship-it",
     number: 1,
-    name: "Ship It",
+    name: "Deploy It",
     subtitle: "A Portfolio Site, Live on Cloud Run",
     tagline: "From empty repo to a public URL that redeploys when you merge a pull request.",
     youBuild: "A live site, auto-deployed on PR merge.",
@@ -617,7 +617,7 @@ permissions: { contents: read, id-token: write }  # id-token = WIF
         diagram: "llm-flow",
         body: [
           "Three moving parts: a frontend (a box where the user types something and sees a response); a backend endpoint (a route like /api/ask that receives the text, builds a prompt, and calls the model — this must live on the server); and Vertex AI (you send messages, you get a generated response).",
-          "The one security rule: keep model calls server-side. Never call the model directly from browser JavaScript, and never ship credentials to the client. The browser talks to your backend; your backend talks to Vertex AI.",
+          "The one security rule: keep model calls server-side. Never call the model directly from browser JavaScript, and never send credentials to the client. The browser talks to your backend; your backend talks to Vertex AI.",
         ],
       },
       {
@@ -717,7 +717,7 @@ export async function POST(req: Request) {
       },
       {
         id: "make-it-smart/ship",
-        eyebrow: "Step 5 · Wire It In & Ship",
+        eyebrow: "Step 5 · Integrate and Deploy",
         title: "Connect the frontend and deploy",
         body: [
           "Add a chat box, deploy through the same PR-merge loop, then test against edge cases: an off-topic question, an empty input, something not in your resume. Confirm it degrades gracefully.",
@@ -944,7 +944,7 @@ const answer  = await gemini(\`
       {
         id: "ground-it/refine",
         eyebrow: "Step 5 · Refine & Connect",
-        title: "Tune retrieval, then ship",
+        title: "Tune retrieval, then deploy",
         body: [
           "A first RAG system is rarely great; making it good is the real learning. In order of impact: tune chunk size & overlap (too big and retrieval is vague, too small and it loses context); tune how many chunks to retrieve (more context isn't always better — irrelevant chunks distract the model); and connect from Cloud Run securely.",
         ],
@@ -1097,7 +1097,7 @@ server.tool(
       {
         id: "open-it-up/deploy",
         eyebrow: "Step 3 · Deploy & Connect",
-        title: "Ship it and plug Claude in",
+        title: "Deploy and connect Claude",
         body: [
           "Deploy the MCP server to Cloud Run as a second service (same Terraform + PR-merge pattern as your site). Register your provider's OAuth callback URLs, including Claude's callback — missing callback URLs are the most common reason connections fail. Then in Claude: Settings → Connectors → Add custom connector, paste your server URL, click Connect, and complete the OAuth sign-in. Your tools appear.",
         ],
@@ -1127,7 +1127,7 @@ server.tool(
         title: "AI features to build into this project",
         body: [
           "You now own every layer — site, model, retrieval, and an authenticated AI doorway. Features that build naturally on that, roughly easiest to most ambitious: recruiter-tuned summaries; “chat with my work” over all your documents with citations; a self-updating site via MCP (your CMS becomes a conversation); auto-drafted blog posts; semantic project search; a contact-triage agent; an eval harness that scores your RAG answers against known-good Q&A pairs; and a multi-step agent given several tools and a goal.",
-          "The through-line: every one of these is the same loop — describe, build, verify, ship — applied to a new problem, on infrastructure you own. That loop, plus the judgment to secure and evaluate what you build, is AI engineering. You've now done it end to end.",
+          "The through-line: every one of these is the same loop — describe, build, verify, deploy — applied to a new problem, on infrastructure you own. That loop, plus the judgment to secure and evaluate what you build, is AI engineering. You've now done it end to end.",
         ],
       },
     ],
