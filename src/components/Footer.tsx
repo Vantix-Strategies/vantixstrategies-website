@@ -5,7 +5,7 @@ const footerLinks = {
   capabilities: [
     { label: "AI Orchestration", href: "/capabilities/ai-orchestration" },
     { label: "Data Engineering", href: "/capabilities/data-engineering" },
-    { label: "Operational Redesign", href: "/capabilities/operational-redesign" },
+    { label: "Organizational Modernization", href: "/capabilities/organizational-modernization" },
   ],
   company: [
     { label: "About", href: "/about" },
@@ -36,7 +36,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-zinc-500 text-xs leading-relaxed max-w-xs">
-              Forward Deployed Engineers. We do not deliver strategy decks. We ship production systems inside your environment.
+              Forward Deployed Engineers working in your environment, on technology your team owns.
             </p>
           </div>
 

@@ -7,7 +7,7 @@ const engagements = [
     label: "Discovery Sprint",
     duration: "2 Weeks",
     description:
-      "A focused diagnostic engagement. We map your data architecture, AI readiness, and identify the highest leverage implementation opportunities. Delivered as a prioritized technical roadmap backed by code spikes, not slides.",
+      "A focused diagnostic engagement. We map your data architecture, AI readiness, and identify the highest leverage implementation opportunities. Delivered as a prioritized technical roadmap backed by technical investigations.",
     deliverables: [
       "Current-state technical audit",
       "AI/data maturity assessment",
@@ -20,35 +20,35 @@ const engagements = [
     label: "Embedded FDE Engagement",
     duration: "8 to 16 Weeks",
     description:
-      "Our core offering. One to three senior FDEs embed directly in your engineering or data organization. We operate inside your tools, your repositories, and your sprint cadence while shipping production systems from start to finish.",
+      "An FDE pod embeds directly in your organization. The pod works in your tools and repositories, iterates directly with stakeholders, and stays accountable through rollout and handoff.",
     deliverables: [
       "Production AI or data systems, fully integrated",
       "Internal documentation & runbooks",
       "Knowledge transfer to your team",
       "Codebase ready for handoff with CI/CD",
     ],
-    ideal: "Teams that need to ship AI to production in weeks, not quarters.",
+    ideal: "Teams with a scoped AI or data initiative that needs embedded engineering.",
     highlighted: true,
   },
   {
-    label: "Operational Redesign",
+    label: "Organizational Modernization",
     duration: "Custom",
     description:
-      "Post acquisition or large scale operational transformation. We scope, staff, and execute a multi workstream engagement with defined milestones and executive reporting cadence.",
+      "We help your organization move to smaller pods with a shared AI development lifecycle, clear decision rights, and a way to measure adoption.",
     deliverables: [
-      "Cross entity system integration",
-      "Process automation implementation",
-      "Executive dashboard & KPI instrumentation",
+      "Pod structure and decision rights",
+      "AI development standards and workflows",
+      "Measures for adoption, quality, and lead time",
       "Ongoing advisory retainer available",
     ],
-    ideal: "Post M&A integration or enterprise wide operational transformation.",
+    ideal: "Organizations adopting AI-assisted delivery across teams.",
   },
 ];
 
 export const metadata: Metadata = {
   title: "Pricing",
   description:
-    "Engagement models for Forward Deployed AI engineering — from a two-week Discovery Sprint to embedded build teams. Priced for production outcomes, not slide decks.",
+    "Engagement models for Forward Deployed AI engineering — from a two-week Discovery Sprint to embedded build teams.",
   alternates: { canonical: "/pricing" },
   openGraph: {
     title: "Pricing | Vantix Strategies",

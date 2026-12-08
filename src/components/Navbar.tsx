@@ -9,7 +9,7 @@ import { Menu, X } from "lucide-react";
 const navLinks = [
   { href: "/services", label: "Services" },
   { href: "/value-calculator", label: "Value" },
-  { href: "/process", label: "Process" },
+  { href: "/process", label: "FDE Model" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
 ];

@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/capabilities", priority: 0.9, changeFrequency: "monthly" },
     { path: "/capabilities/ai-orchestration", priority: 0.8, changeFrequency: "monthly" },
     { path: "/capabilities/data-engineering", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/capabilities/operational-redesign", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/capabilities/organizational-modernization", priority: 0.8, changeFrequency: "monthly" },
     { path: "/services", priority: 0.8, changeFrequency: "monthly" },
     { path: "/process", priority: 0.7, changeFrequency: "monthly" },
     { path: "/pricing", priority: 0.8, changeFrequency: "monthly" },

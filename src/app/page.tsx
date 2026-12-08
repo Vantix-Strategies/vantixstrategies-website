@@ -7,18 +7,17 @@ import DotBackground from "@/components/DotBackground";
 
 const TECH_BADGES = [
   "Python", "TypeScript", "LangChain", "LlamaIndex",
-  "VectorDB", "Snowflake", "dbt", "Airflow",
+  "VectorDB", "Snowflake", "dbt",
   "AWS", "Azure", "Terraform", "CI/CD",
   "FastAPI", "Docker", "Kubernetes", "PostgreSQL",
 ];
 
 const FDE_COMPARISON = [
-  { dimension: "Delivery Format", vantix: "Production Code", traditional: "Strategy Decks" },
-  { dimension: "Engagement Model", vantix: "Embedded in Your Org", traditional: "Advisory / External" },
-  { dimension: "Output", vantix: "Systems Ready for Handoff", traditional: "Roadmaps & Recommendations" },
-  { dimension: "Ownership", vantix: "Client Owns All IP", traditional: "Vendor Retains Leverage" },
-  { dimension: "Timeline", vantix: "Weeks to Production", traditional: "Months to POC" },
-  { dimension: "Risk", vantix: "Low. We ship or iterate.", traditional: "High. Advice is unvalidated." },
+  { dimension: "Starting Point", vantix: "A workflow observed with users", traditional: "A brief agreed at kickoff" },
+  { dimension: "Engagement Model", vantix: "FDEs embedded with stakeholders", traditional: "An external advisory team" },
+  { dimension: "Feedback", vantix: "Users try each working revision", traditional: "Stakeholders review recommendations" },
+  { dimension: "Delivery", vantix: "Working systems in your environment", traditional: "An implementation roadmap" },
+  { dimension: "Ownership", vantix: "Your team owns the code and runbooks", traditional: "Implementation assigned after review" },
 ];
 
 const SERVICES = [
@@ -28,7 +27,7 @@ const SERVICES = [
     title: "Custom AI Orchestration",
     subtitle: "RAG Pipelines · Agents · LLM Ops",
     description:
-      "We architect and ship production AI systems: retrieval augmented generation pipelines, multi agent frameworks, and LLM orchestration layers, deployed inside your existing infrastructure. No pilot theater. No vendor lock in.",
+      "We build retrieval augmented generation pipelines, multi-agent workflows, and LLM orchestration layers inside your existing infrastructure.",
     bullets: [
       "Context aware RAG over proprietary data",
       "Autonomous agent workflows (LangChain, LlamaIndex)",
@@ -40,7 +39,7 @@ const SERVICES = [
     href: "/capabilities/data-engineering",
     number: "02",
     title: "Embedded Enterprise Data Engineering",
-    subtitle: "Snowflake · dbt · Airflow · Delta Lake",
+    subtitle: "Snowflake · dbt · Delta Lake",
     description:
       "Modern AI requires trustworthy data. We embed directly into your data organization to build the pipelines, semantic layers, and governance structures that make enterprise AI actually work.",
     bullets: [
@@ -51,25 +50,25 @@ const SERVICES = [
     ],
   },
   {
-    href: "/capabilities/operational-redesign",
+    href: "/capabilities/organizational-modernization",
     number: "03",
-    title: "Post Acquisition Operational Redesign",
-    subtitle: "M&A Integration · Tech Stack Consolidation",
+    title: "Organizational Modernization",
+    subtitle: "FDE Pods · AI Development Lifecycle",
     description:
-      "When your M&A closes, execution is everything. We accelerate integration by mapping, consolidating, and redesigning fragmented technical operations so the deal delivers its projected value.",
+      "We help you organize delivery around FDE pods and put a shared AI development lifecycle into the tools your teams already use.",
     bullets: [
-      "Legacy system audit & rationalization",
-      "Cross organization data and process integration",
-      "Workflow automation across combined entities",
-      "Executive dashboards & operational KPIs",
+      "Pod design and decision rights",
+      "Intake and ownership across teams",
+      "Shared AI development and review standards",
+      "Adoption, quality, and lead time measurement",
     ],
   },
 ];
 
 const STATS = [
-  { value: "95%", label: "Of AI pilots die in staging. Ours do not." },
-  { value: "<6 weeks", label: "From kickoff to production deployment" },
-  { value: "100%", label: "Production systems, owned by you" },
+  { value: "Embedded pods", label: "FDEs work alongside the people who use the system." },
+  { value: "Rapid iteration", label: "Stakeholders try working versions and shape the next change." },
+  { value: "Client ownership", label: "Your team owns the code, infrastructure, and operating knowledge." },
 ];
 
 export default function HomePage() {
@@ -107,8 +106,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-base md:text-lg text-zinc-400 max-w-xl mb-12 leading-relaxed font-light">
-              We are Forward Deployed Engineers. We do not deliver strategy decks;
-              we ship production systems inside your existing environment.
+              Our Forward Deployed Engineering pods use an AI-driven development lifecycle to solve business problems with your team, inside your environment.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -286,10 +284,10 @@ export default function HomePage() {
             className="text-4xl md:text-5xl text-white mb-6"
             style={{ fontWeight: 300, letterSpacing: "0.05em" }}
           >
-            Ready to ship?
+            Where should we start?
           </h2>
           <p className="text-base text-zinc-400 font-light mb-12 max-w-xl mx-auto leading-relaxed">
-            Describe your initiative. We&apos;ll scope an engagement that delivers production results, not a proof of concept.
+            Tell us which workflow needs attention. We’ll work with your team to define the problem and scope an engagement.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

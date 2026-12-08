@@ -22,7 +22,7 @@ const engagementPhases = [
   },
   {
     phase: "Deploy",
-    details: "Ship production infrastructure with monitoring, rollback, and runbook documentation.",
+    details: "Deploy infrastructure with monitoring, rollback, and runbook documentation.",
   },
   {
     phase: "Handoff",
@@ -57,7 +57,7 @@ export default function AIOrchestrationPage() {
             RAG · Agents · LLM Ops · Evaluation
           </p>
           <p className="text-zinc-400 font-light max-w-3xl leading-relaxed">
-            We design and ship production AI systems inside your environment. That includes retrieval augmented generation,
+            We design and build production AI systems inside your environment. That includes retrieval augmented generation,
             multi-agent workflows, evaluation infrastructure, and operational guardrails that keep systems reliable after launch.
           </p>
         </div>
@@ -105,7 +105,7 @@ export default function AIOrchestrationPage() {
             Need Production AI, Not a Demo?
           </h2>
           <p className="text-zinc-400 font-light mb-10 max-w-xl mx-auto">
-            We can scope an embedded engagement and begin shipping inside weeks.
+            We can scope an embedded engagement around your workflow, data, and deployment needs.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

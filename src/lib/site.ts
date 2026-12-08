@@ -12,7 +12,7 @@ export const SITE_URL = (
 export const SITE_NAME = "Vantix Strategies";
 
 export const SITE_DESCRIPTION =
-  "We do not deliver strategy decks. We ship production AI systems inside your existing environment. Forward Deployed Engineers specializing in AI orchestration, enterprise data engineering, and operational redesign.";
+  "Vantix Strategies embeds small engineering pods to deliver AI orchestration, enterprise data engineering, and organizational modernization. Your team owns the technology.";
 
 export const SITE_TAGLINE = "AI Forward Deployed Engineering";
 

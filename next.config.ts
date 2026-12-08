@@ -19,6 +19,11 @@ const nextConfig: NextConfig = {
       // host redirect here — it fights Vercel's redirect and causes an infinite
       // loop (ERR_TOO_MANY_REDIRECTS).
       {
+        source: "/capabilities/operational-redesign",
+        destination: "/capabilities/organizational-modernization",
+        permanent: true,
+      },
+      {
         source: "/benchmarks",
         destination: "/blog/industry-metrics-we-evaluated",
         permanent: true,

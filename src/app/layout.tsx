@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
-  keywords: ["forward deployed engineering", "AI consulting", "LangChain", "RAG", "AI agents", "enterprise data engineering", "Snowflake", "operational redesign"],
+  keywords: ["forward deployed engineering", "AI consulting", "LangChain", "RAG", "AI agents", "enterprise data engineering", "Snowflake", "organizational modernization"],
   authors: [{ name: SITE_NAME }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: `${SITE_NAME} | ${SITE_TAGLINE}`,
-    description: "Engineering Impact at the Speed of AI. We ship production systems inside your existing environment.",
+    description: "Embedded engineering pods build AI and data systems your team owns.",
     url: SITE_URL,
     siteName: SITE_NAME,
     locale: "en_US",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${SITE_NAME} | ${SITE_TAGLINE}`,
-    description: "Engineering Impact at the Speed of AI. We ship production systems inside your existing environment.",
+    description: "Embedded engineering pods build AI and data systems your team owns.",
   },
   robots: {
     index: true,

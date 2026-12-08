@@ -5,11 +5,11 @@ import { ContactForm } from "@/app/contact/ContactForm";
 
 const principles = [
   {
-    label: "Code, not decks.",
-    body: "Every engagement ends with production systems checked into your repositories, not a PDF filed away. Our deliverables are measured in uptime and adoption, not page count.",
+    label: "Accountable for outcomes.",
+    body: "We agree on how to measure success, work in your repositories, and review the results with your team.",
   },
   {
-    label: "Embedded, not external.",
+    label: "Embedded with your team.",
     body: "We join your Slack, attend your standups, and operate inside your security perimeter. Insights and institutional knowledge stay with you always.",
   },
   {
@@ -39,19 +39,17 @@ export default function AboutPage() {
               AI Potential and Enterprise Reality.
             </h1>
             <p className="text-zinc-400 font-light leading-relaxed mb-6">
-              Vantix Strategies is an AI Forward Deployed Engineering consultancy headquartered in Minneapolis, MN. We serve Fortune 500 enterprises and high growth companies that need more than a strategy. They need engineers who embed inside the business and ship.
+              Vantix Strategies is an AI Forward Deployed Engineering consultancy headquartered in Minneapolis, MN. We work with enterprise and growth teams directly in their workflows, systems, and repositories.
             </p>
             <p className="text-zinc-400 font-light leading-relaxed">
-              The FDE model was pioneered at the frontier of enterprise software. We bring that operating model to AI implementation, data infrastructure, and post acquisition integration. These are domains where the gap between vision and production reality is widest, and the cost of that gap is highest.
+              We apply the FDE model to AI orchestration, enterprise data engineering, and organizational modernization. A shared AI development lifecycle gives small teams the standards and tools to own work end to end.
             </p>
           </div>
 
           <div className="border border-zinc-800 divide-y divide-zinc-800">
             {[
-              { metric: "95%", label: "Enterprise AI projects fail to reach production" },
-              { metric: "Weeks", label: "Average time from kickoff to first production deployment" },
-              { metric: "0", label: "Client IP retained by Vantix" },
-              { metric: "100%", label: "Senior engineers only. No junior staffing model." },
+              { metric: "FDE pods", label: "Versatile FDEs who work directly with your team" },
+              { metric: "Your technology", label: "Systems, code, and documentation your team owns" },
             ].map((item, i) => (
               <div key={i} className="px-8 py-6">
                 <div className="text-2xl text-white mb-1" style={{ fontWeight: 300 }}>

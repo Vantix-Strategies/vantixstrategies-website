@@ -9,7 +9,7 @@ const services = [
     title: "Custom AI Orchestration",
     subtitle: "RAG · Agents · LLM Ops · Evaluation",
     description:
-      "We design, build, and deploy production AI systems inside your existing infrastructure. From retrieval augmented generation pipelines over your proprietary data corpus to autonomous multi agent frameworks, our FDEs operate at the system level, not the slide level.",
+      "We design, build, and deploy production AI systems inside your existing infrastructure. From retrieval augmented generation pipelines over your proprietary data corpus to autonomous multi agent frameworks, our FDEs work directly in your environment.",
     features: [
       "RAG architecture over internal knowledge bases",
       "Multi agent orchestration (LangChain, LlamaIndex)",
@@ -24,47 +24,45 @@ const services = [
     href: "/capabilities/data-engineering",
     number: "02",
     title: "Embedded Enterprise Data Engineering",
-    subtitle: "Snowflake · dbt · Airflow · Delta Lake · Spark",
+    subtitle: "Snowflake · dbt · Delta Lake · Spark",
     description:
       "AI is only as good as the data beneath it. We embed directly into your data organization to build the foundational pipelines, semantic layers, and governance structures that transform raw enterprise data into a reliable AI substrate.",
     features: [
       "Data lakehouse architecture & modernization",
       "Snowflake, Databricks & Delta Lake implementation",
       "dbt semantic layer & data model design",
-      "Airflow / Prefect orchestration pipelines",
+      "Prefect orchestration pipelines",
       "Real time streaming (Kafka, Kinesis)",
       "Data quality, observability & lineage (Great Expectations, Monte Carlo)",
     ],
-    stack: ["Snowflake", "dbt", "Airflow", "Spark", "Kafka", "Delta Lake", "Terraform", "AWS / Azure"],
+    stack: ["Snowflake", "dbt", "Spark", "Kafka", "Delta Lake", "Terraform", "AWS / Azure"],
   },
   {
-    href: "/capabilities/operational-redesign",
+    href: "/capabilities/organizational-modernization",
     number: "03",
-    title: "Post Acquisition Operational Redesign",
-    subtitle: "M&A Integration · Tech Rationalization · Process Automation",
+    title: "Organizational Modernization",
+    subtitle: "FDE Pods · AI Development Lifecycle",
     description:
-      "M&A creates complexity that consulting decks cannot resolve. Our FDEs embed in the combined entity after close to map, consolidate, and redesign technical operations, compressing multi year integration timelines and protecting projected deal value.",
+      "We help you organize delivery around FDE pods and put a shared AI development lifecycle into the tools your teams already use.",
     features: [
-      "Legacy system audit & technology rationalization",
-      "Cross entity data integration & master data management",
-      "Process automation across combined business units",
-      "ERP and SaaS stack consolidation",
-      "Executive operational KPI dashboards",
-      "Change management and documentation handoff",
+      "Pod design and decision rights",
+      "Intake and ownership across teams",
+      "Shared AI development and review standards",
+      "Adoption, quality, and lead time measurement",
     ],
-    stack: ["Python", "TypeScript", "SQL", "Power BI", "Tableau", "CI/CD", "AWS", "Azure"],
+    stack: ["AI-DLC", "Pod design", "Governance", "Evaluation"],
   },
 ];
 
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "AI orchestration, enterprise data engineering, and post-acquisition operational redesign — delivered by Forward Deployed Engineers embedded in your team.",
+    "AI orchestration, enterprise data engineering, and organizational modernization — delivered by Forward Deployed Engineers embedded in your team.",
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Services | Vantix Strategies",
     description:
-      "AI orchestration, data engineering, and operational redesign, delivered by embedded Forward Deployed Engineers.",
+      "AI orchestration, data engineering, and organizational modernization, delivered by embedded Forward Deployed Engineers.",
     url: "/services",
     images: ["/opengraph-image.png"],
   },
@@ -81,9 +79,7 @@ export default function ServicesPage() {
             className="text-4xl md:text-6xl text-white mt-3 mb-6 max-w-3xl"
             style={{ fontWeight: 300, letterSpacing: "0.05em" }}
           >
-            Production Systems.
-            <br />
-            Not Recommendations.
+            Embedded Engineering Services
           </h1>
           <p className="text-zinc-400 font-light max-w-xl leading-relaxed">
             Three core service lines. One delivery model: embedded, accountable, and production focused.
@@ -160,7 +156,7 @@ export default function ServicesPage() {
             Scope an Engagement
           </h2>
           <p className="text-zinc-400 font-light mb-10 max-w-lg mx-auto">
-            Tell us what you&apos;re building. We&apos;ll tell you how we can be embedded in it within weeks.
+            Tell us what you&apos;re building. We&apos;ll tell you how an FDE pod can help.
           </p>
           <Link
             href="/about#contact"
