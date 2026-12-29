@@ -4,6 +4,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Check } from "lucide-react";
 import DotBackground from "@/components/DotBackground";
+import ClientLogos from "@/components/ClientLogos";
 
 const TECH_BADGES = [
   "Python", "TypeScript", "LangChain", "LlamaIndex",
@@ -142,6 +143,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ── Worked with ── */}
+      <ClientLogos />
 
       {/* ── Services ── */}
       <section className="border-t border-zinc-800 py-24 bg-[#09090b]">
