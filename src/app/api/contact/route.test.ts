@@ -106,6 +106,7 @@ describe("POST /api/contact — SMTP configuration", () => {
     vi.stubEnv("SMTP_HOST", "");
     vi.stubEnv("SMTP_USER", "");
     vi.stubEnv("SMTP_PASS", "");
+    vi.stubEnv("SMTP_FROM", "");
     const POST = await loadRoute();
 
     const res = await POST(request(VALID_BODY));
@@ -124,6 +125,7 @@ describe("POST /api/contact — SMTP configuration", () => {
     vi.stubEnv("SMTP_HOST", "smtp.vantix.test");
     vi.stubEnv("SMTP_USER", RECIPIENT);
     vi.stubEnv("SMTP_PASS", "hunter2");
+    vi.stubEnv("SMTP_FROM", RECIPIENT);
     const POST = await loadRoute();
 
     const res = await POST(request(VALID_BODY));
